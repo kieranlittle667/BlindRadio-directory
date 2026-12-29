@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 group-title="Brinify Network",Blind Music [Brinify Network]
+http://brynify.me:8000/blindmusic.mp3
+#EXTINF:-1 group-title="Brinify Network",Christmas [Brinify Network]
+http://brynify.me:8000/christmas.mp3
+#EXTINF:-1 group-title="Brinify Network",Classics [Brinify Network]
+http://brynify.me:8000/classics.mp3
+#EXTINF:-1 group-title="Brinify Network",Mewpark Cam [Brinify Network]
+http://brynify.me:8000/mewpark.ogg
+#EXTINF:-1 group-title="Brinify Network",MSC [Brinify Network]
+http://brynify.me:8000/msc.mp3
+#EXTINF:-1 group-title="Brinify Network",Pop [Brinify Network]
+http://brynify.me:8000/pop.mp3
+#EXTINF:-1 group-title="Brinify Network",Seddy [Brinify Network]
+http://brynify.me:8000/seddy.mp3
+#EXTINF:-1 group-title="Brinify Network",TV [Brinify Network]
+http://brynify.me:8000/tv.mp3
+#EXTINF:-1 group-title="Brinify Network",TV (128k) [Brinify Network]
+http://brynify.me:8000/tv128.mp3
+#EXTINF:-1 group-title="Brinify Network",YT [Brinify Network]
+http://brynify.me:8000/yt.mp3
