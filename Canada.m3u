@@ -8,7 +8,7 @@ https://26733.live.streamtheworld.com/CBHA_CBC.mp3
 #EXTINF:-1 group-title="cbc",CBC Radio 1 Sydney
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBIS_CBC.mp3
 #EXTINF:-1 group-title="cbc",CBC Radio 1 Toronto
-https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/adaptive_128/1sdvbbio/00000114/media_217127.aac
+https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
 #EXTINF:-1 group-title="cbc",CBC Radio 1 Montréal
 http://27033.live.streamtheworld.com:80/CBMEFM_CBC_SC
 #EXTINF:-1 group-title="cbc",CBC Radio 1 Québec City
@@ -24,7 +24,7 @@ https://rcavliveaudio.akamaized.net/hls/live/2006973/P-2OTOR0_TOR/master.m3u8
 #EXTINF:-1 group-title="cbc",CBC Music Atlantic
 https://26183.live.streamtheworld.com/CBH_CBC_SC
 #EXTINF:-1 group-title="cbc",CBC Music Central
-https://cbcradiolive.akamaized.net/hls/live/2041056/ES_R2CWP/adaptive_192/b16jqi62/00000114/media_217889.aac
+https://cbcradiolive.akamaized.net/hls/live/2041056/ES_R2CWP/master.m3u8
 #EXTINF:-1 group-title="cbc",CBC Music Eastern
 https://26373.live.streamtheworld.com/CBLFM_CBC_SC
 #EXTINF:-1 group-title="cbc",CBC Music Mountain
