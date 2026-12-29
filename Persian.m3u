@@ -48,7 +48,7 @@ https://stream.zeno.fm/jl8n7thgcdftv
 #EXTINF:-1,Radio Sarcheshmeh
 http://sarcheshmeh.icdndhcp.com:18452/stream
 #EXTINF:-1,Persian VIP
-https://radio.persianvip.com:8888/
+https://radio.persianvip.com:8888/stream
 #EXTINF:-1,Radio Setareh
 https://s2.free-shoutcast.com/stream/18256
 #EXTINF:-1,Radio Yar
@@ -62,7 +62,7 @@ http://s1.cdn1.iranseda.ir:1935/liveedge/radio-namayesh/playlist.m3u8
 #EXTINF:-1,Radio Varzesh
 http://s1.cdn1.iranseda.ir:1935/liveedge/radio-varzesh/playlist.m3u8
 #EXTINF:-1,Radio Varzesh 2
-https://corsply-v0s4.cfbanana.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/radiovarzesh/live/576p/index.m3u8
+https://live-aburayhan1107.telewebion.ir/ek/radiovarzesh/live/576p/index.m3u8
 #EXTINF:-1,Radio Ran
 https://ams1.reliastream.com/proxy/avico00?mp=/live
 #EXTINF:-1,PMC Select
