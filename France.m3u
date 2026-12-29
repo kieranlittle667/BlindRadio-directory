@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="Allzic",Alzic Radio Humour
+#EXTINF:-1 group-title="Allzic",Allzic Radio Humour
 http://allzic25.ice.infomaniak.ch/allzic25.mp3
 #EXTINF:-1 group-title="Allzic",Allzic Radio Classic
 http://allzic06.ice.infomaniak.ch/allzic06.mp3
@@ -146,7 +146,7 @@ https://icecast.radiofrance.fr/fbbourgogne-midfi.mp3?ID=pd569ib97j
 #EXTINF:-1 group-title="Ici",Ici Breiz Izel
 https://icecast.radiofrance.fr/fbbreizizel-midfi.mp3?ID=pd569ib97j
 #EXTINF:-1 group-title="Ici",Ici Champagne Ardenne
-http://reims.ice.infomaniak.ch/reims-64.aac
+https://icecast.radiofrance.fr/fbchampagne-midfi.mp3
 #EXTINF:-1 group-title="Ici",Ici Cotentin
 https://icecast.radiofrance.fr/fbcotentin-midfi.mp3?ID=pd569ib97j
 #EXTINF:-1 group-title="Ici",Ici Creuse
