@@ -4,11 +4,9 @@ http://listen.livestreamingservice.com/181-classical_128k.mp3
 #EXTINF:-1 group-title="181.FM",181.FM Classical Guitar
 http://listen.181fm.com/181-classicalguitar_128k.mp3
 #EXTINF:-1 group-title="ABC Classic",ABC Classic FM
-http://stream.zeno.fm/omumxm9egmytv
+https://abc.streamguys1.com/live/classicfmnsw/icecast.audio
 #EXTINF:-1 group-title="ABC Classic",ABC Classic 2
-https://abc.streamguys1.com/live/classicfmnsw/icecast.audio
-#EXTINF:-1 group-title="ABC Classic",ABC Classic Drive
-https://abc.streamguys1.com/live/classicfmnsw/icecast.audio
+https://streaming.abc-cdn.net.au/audio/hls/classic2.m3u8?source=web
 #EXTINF:-1 group-title="Accent 4",Accent 4
 http://str0.creacast.com/accent4
 #EXTINF:-1 group-title="Adagio.FM",Adagio.FM - Timeless Classical Music
@@ -40,7 +38,7 @@ http://streams.greenhost.nl:8080/oudemuziek
 #EXTINF:-1 group-title="De Gehoorde Stilte",De Gehoorde Stilte
 http://streams.greenhost.nl:8080/gehoordestilte
 #EXTINF:-1 group-title="DR P2",DR P2 Klassisk
-https://opml.radiotime.com/Tune.ashx?id=s37197&formats=mp3,aac,ogg,hls
+http://live-icy.gss.dr.dk/A/A04H.mp3
 #EXTINF:-1 group-title="Epic",Epic Classical Piano
 https://holiday.stream.publicradio.org/peacefulpiano.mp3
 #EXTINF:-1 group-title="Epic",Epic Romantic Piano
@@ -73,7 +71,7 @@ https://stream.epic-lounge.com/ibiza-chillout-lounge
 https://stream.epic-lounge.com/coffee-bar-lounge
 #EXTINF:-1 group-title="Epic",Epic Classical Romance
 https://stream.epic-classical.com/classical-romance
-#EXTINF:-1 group-title="Epic",Epic  Classical Love Music
+#EXTINF:-1 group-title="Epic",Epic Classical Love Music
 https://stream.epic-classical.com/classical-love-music
 #EXTINF:-1 group-title="Epic",Epic Classical Coffee Bar
 https://stream.epic-classical.com/classical-coffee-bar
