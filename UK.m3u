@@ -661,8 +661,6 @@ http://edge-audio-w2-01.sharp-stream.com:80/bcrxtra.mp3
 http://icecast.bdfm.radio:8000/blackdiamondfm
 #EXTINF:-1 group-title="Community",Blast 106 (Belfast)
 http://195.72.55.45:8000/blast
-#EXTINF:-1 group-title="Community",Bounce Digital Radio
-http://31.170.0.20:8000/bounce
 #EXTINF:-1 group-title="Community",Bradford Asian Radio 1413AM
 http://cast1.asurahosting.com:7806/stream
 #EXTINF:-1 group-title="Community",Branch FM
@@ -1342,7 +1340,7 @@ http://centreforce.streamgb.com:8830/320
 #EXTINF:-1 group-title="Independent and other",Channel 103
 http://n06-eu2.rcs.revma.com:80/1b7wddebanzuv
 #EXTINF:-1 group-title="Independent and other",CHDAB UK
-http://s4.radio.co:80/s8c2ffcbda/listen
+https://broadcastera.chdab.uk/stream
 #EXTINF:-1 group-title="Independent and other",Club Asia
 http://s3.citrus3.com:8320/stream
 #EXTINF:-1 group-title="Independent and other",Coastal Radio DAB
@@ -1721,8 +1719,6 @@ http://listen-nation.sharp-stream.com/swanseabay.mp3?ref=RF
 http://n05-eu2.rcs.revma.com:80/ba4z4acw5znwv
 #EXTINF:-1 group-title="Independent and other",SWU.FM
 http://admin.stream.rinse.fm:8480/stream
-#EXTINF:-1 group-title="Independent and other",TFS Radio
-http://uksoutha.streaming.broadcast.radio:11490/tfsradio
 #EXTINF:-1 group-title="Independent and other",The Amp
 http://likeradiostream.com:80/likealt?ref=RF
 #EXTINF:-1 group-title="Independent and other",The Buzz (Manchester)
@@ -1738,7 +1734,7 @@ http://streaming.soniic.co.uk:8030/stream_hi
 #EXTINF:-1 group-title="Independent and other",The Red
 http://hydra.shoutca.st:8223/stream
 #EXTINF:-1 group-title="Independent and other",The Rock Service
-http://therockservice.servebeer.com:7993/
+https://stream.therockservice.co.uk/stream
 #EXTINF:-1 group-title="Independent and other",The VIP Lounge
 http://solid24.streamupsolutions.com:8061/stream
 #EXTINF:-1 group-title="Independent and other",The Voice 2
