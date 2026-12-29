@@ -40,7 +40,7 @@ https://sportiva.inmystream.it/stream/sportiva
 #EXTINF:-1 group-title="Misc",TeleRadio
 http://stream.laut.fm/teleradio1
 #EXTINF:-1 group-title="Misc",RTL 102.5
-https://stream.rcast.net/210096
+https://streamingv2.shoutcast.com/rtl-1025
 #EXTINF:-1 group-title="Misc",Radio Onda d'Urto
 https://hochimin.urtostream.org:8443/radiondadurto.mp3
 #EXTINF:-1 group-title="Misc",Radio Italy Live
@@ -78,6 +78,6 @@ https://radio.vaticannews.va/stream-it
 #EXTINF:-1 group-title="Misc",Radio Manà Manà Sport Roma
 https://stream10.xdevel.com/audio2s975363-2142/stream/icecast.audio
 #EXTINF:-1 group-title="Misc",Radio Elettrica
-https://nr8.newradio.it/proxy/apselett
+https://nr8.newradio.it/proxy/apselett?mp=/stream
 #EXTINF:-1 group-title="Misc",Radio Bruno Sport Toscana
 http://stream1.xdevel.com/audio7s975355-282/stream/icecast.audio
