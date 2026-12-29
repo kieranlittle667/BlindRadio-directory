@@ -800,7 +800,7 @@ http://hyades.shoutca.st:8053/stream
 #EXTINF:-1 group-title="Community",Future Radio
 http://radio.canstream.co.uk:8007/live.mp3
 #EXTINF:-1 group-title="Community",Gateway 97.8
-http://stream.gateway978.com:8000/dab.mp3
+https://cast.charter.digital/listen/gateway978/dab.mp3
 #EXTINF:-1 group-title="Community",GFM
 http://radio.canstream.co.uk:8065/live.mp3
 #EXTINF:-1 group-title="Community",Glow Radio (Farnborough)
@@ -907,6 +907,8 @@ http://philae.shoutca.st:8054/stream
 http://media-ice.nkpa.co.uk:8004/MR_DAB
 #EXTINF:-1 group-title="Community",Marlow FM 97.5
 http://audio.marlowfm.co.uk:8019/stream
+#EXTINF:-1 group-title="Community",MCR 106.6
+https://stream.rcs.revma.com/7mk07w52htpwv
 #EXTINF:-1 group-title="Community",MDFR, Merseyside Dementia Friendly Radio
 http://s2.radio.co:80/s9e2b0d28b/listen
 #EXTINF:-1 group-title="Community",Mearns FM
@@ -931,8 +933,6 @@ http://streaming04.liveboxstream.uk:8000/stream
 http://stream3.themediasite.co.uk:8168/stream
 #EXTINF:-1 group-title="Community",NLive
 http://nebula.shoutca.st:8085/stream
-#EXTINF:-1 group-title="Community",North Manchester Radio
-http://radio.canstream.co.uk:8061/live.mp3
 #EXTINF:-1 group-title="Community",Nova Radio North East
 http://orion.shoutca.st:8003/stream
 #EXTINF:-1 group-title="Community",Oldham Community Radio
@@ -1136,7 +1136,7 @@ http://uksoutha.streaming.broadcast.radio:16040/susycloudradio
 #EXTINF:-1 group-title="Community",SWINDON 105.5
 http://stream.cotswoldgrp.com:8015/sn
 #EXTINF:-1 group-title="Community",Tameside Radio
-http://edge-audio-w2-01.sharp-stream.com:80/tamesideradio.mp3
+https://stream.rcs.revma.com/ubxtfr0vqtuvv
 #EXTINF:-1 group-title="Community",TD1 Radio
 http://td1.mbc.scot:8000/radio.mp3
 #EXTINF:-1 group-title="Community",Tempo FM
