@@ -4,7 +4,7 @@ http://streaming.azpm.org:80/kuaz128.mp3
 #EXTINF:-1 group-title="AZPM",AZPM Classical
 http://mscp3.live-streams.nl:8250/class-high.aac
 #EXTINF:-1 group-title="AZPM",AZPM Jazz
-https://streaming.azpm.org/jazz256
+http://streaming.azpm.org/jazz256
 #EXTINF:-1 group-title="Blue Lake Public Radio",Blue Lake Public Radio
 http://wblv.streamguys1.com/live
 #EXTINF:-1 group-title="Houston Public Media",Houston Public Media News
