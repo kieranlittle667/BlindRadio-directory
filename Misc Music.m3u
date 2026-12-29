@@ -6,7 +6,7 @@ http://stream.gal.io/arrow
 #EXTINF:-1 group-title="Classic Rock",Radio Beat 95.3 FM
 http://icecast5.play.cz/radiobeat128.mp3
 #EXTINF:-1 group-title="Classic Rock",Radio Caroline 259 Gold
-http://www.rcgoldserver.eu:8253
+http://www.rcgoldserver.eu:8253/stream
 #EXTINF:-1 group-title="Classic Rock",The Sound FM 93.8
 https://mediaworks.streamguys1.com/sound_net_icy?Dist=TuneIn
 #EXTINF:-1 group-title="Classic Rock",Virgin Rock Classics
@@ -62,7 +62,7 @@ http://radio.linn.co.uk:8000/autodj
 #EXTINF:-1 group-title="Jazz",Shonan Beach FM 78.9
 http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a
 #EXTINF:-1 group-title="Jazz",Smooth Jazz Florida Plus HQ
-http://usa6.fastcast4u.com/proxy/wsjfhd
+https://vip2.fastcast4u.com/proxy/wsjfplus?mp=/1
 #EXTINF:-1 group-title="Jazz",SubLime
 http://playerservices.streamtheworld.com/api/livestream-redirect/SUBLIME.mp3
 #EXTINF:-1 group-title="Jazz",TSF Jazz 89.9 FM
@@ -80,7 +80,7 @@ http://african1paris.ice.infomaniak.ch/african1paris-64.mp3
 #EXTINF:-1 group-title="Mixed Music",Beautiful Instrumentals
 http://hydra.cdnstream.com/1822_128
 #EXTINF:-1 group-title="Mixed Music",Best FM 95.6
-http://46.20.7.126/;stream.mp3
+https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8
 #EXTINF:-1 group-title="Mixed Music",Buddha Radio
 http://legacy.scahw.com.au/2buddha_32
 #EXTINF:-1 group-title="Mixed Music",Bylgjan FM 98.9
@@ -100,7 +100,7 @@ http://playerservices.streamtheworld.com/pls/XHENOFMAAC.pls
 #EXTINF:-1 group-title="Mixed Music",Radio Atlantis 101.7 FM
 https://atlantisfm.radionetz.de/atlantisfm.mp3
 #EXTINF:-1 group-title="Mixed Music",Radio Caroline UK
-http://78.129.202.200:8040
+http://78.129.202.200:8040/;stream.mp3
 #EXTINF:-1 group-title="Mixed Music",Radio Voima 98.6
 https://cast2.radiovoima.fi/voima.mp3
 #EXTINF:-1 group-title="Mixed Music",RTL Radio Lëtzebuerg 88.9
@@ -154,7 +154,7 @@ http://rastamusic.streamguys.com/rastamusic.mp3
 #EXTINF:-1 group-title="Reggae",Rasta Music
 http://ais.rastamusic.com/rastamusic.mp3
 #EXTINF:-1 group-title="Rock",92.5 The River
-http://72.13.83.130:8010/
+http://72.13.83.130:8010/;stream.mp3
 #EXTINF:-1 group-title="Rock",94.9 The Bridge
 https://ice41.securenetsystems.net/KBGE
 #EXTINF:-1 group-title="Rock",Addict Radio Rock
@@ -292,7 +292,7 @@ https://uk1.streamingpulse.com/ssl/grollooradio
 #EXTINF:-1 group-title="Misc",KroneHit Ultra HD
 https://secureonair.krone.at/kronehit-ultra-hd.aac
 #EXTINF:-1 group-title="Misc",M-1 Plius
-http://radio.m-1.fm/m1plius/aacp320
+https://radio.m-1.fm/m1plius/mp3
 #EXTINF:-1 group-title="Misc",Stream 91.121.104.139
 http://nr7.newradio.it:9350/stream
 #EXTINF:-1 group-title="Misc",Dance Wave!
