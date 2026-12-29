@@ -81,3 +81,13 @@ https://stream10.xdevel.com/audio2s975363-2142/stream/icecast.audio
 https://nr8.newradio.it/proxy/apselett?mp=/stream
 #EXTINF:-1 group-title="Misc",Radio Bruno Sport Toscana
 http://stream1.xdevel.com/audio7s975355-282/stream/icecast.audio
+#EXTINF:-1 group-title="Radio 105",Radio 105
+http://icecast.unitedradio.it/Radio105.mp3
+#EXTINF:-1 group-title="Virgin Radio",Virgin Radio Classic Rock
+http://icy.unitedradio.it/VirginRockClassics.mp3
+#EXTINF:-1 group-title="RDS",RDS Relax
+http://icstream.rds.radio/rdsrelax
+#EXTINF:-1 group-title="Misc",Radio Italia Solo Musica Italiana
+https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Misc",Radio Armisa
+https://onair.armisa.it/listen/armisa/radio.mp3

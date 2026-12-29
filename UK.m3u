@@ -1991,3 +1991,59 @@ http://virgin.live.stream.broadcasting.news/stream-chilled?ref=RF
 http://virgin.live.stream.broadcasting.news/stream-popup?ref=RF
 #EXTINF:-1 group-title="Virgin Radio",Virgin Radio Legends
 http://virgin.live.stream.broadcasting.news/stream-legends?ref=RF
+#EXTINF:-1 group-title="Kiss",Kiss
+https://live-bauerkiss.sharp-stream.com/kissnational.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Kiss",Kisstory
+https://live-bauerkiss.sharp-stream.com/kisstory.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Kiss",Kiss Fresh
+https://live-bauerkiss.sharp-stream.com/kissfresh.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Kiss",Kiss Dance
+https://live-bauerkiss.sharp-stream.com/kissdance.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Kiss",Kisstory R&B
+https://live-bauerkiss.sharp-stream.com/kisstoryrb.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Magic",Magic Radio
+https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Magic",Mellow Magic
+https://stream-mz.hellorayo.co.uk/magicmellow.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Magic",Magic Musicals
+https://stream-mz.hellorayo.co.uk/magicmusicals.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Magic",Magic Soul
+https://stream-mz.hellorayo.co.uk/magicsoul.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Magic",Magic Chilled
+https://stream-mz.hellorayo.co.uk/magicchilled.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Magic",Magic Classical
+https://stream-mz.hellorayo.co.uk/scala.aac
+#EXTINF:-1 group-title="Greatest Hits Radio",Greatest Hits Radio
+https://stream-mz.hellorayo.co.uk/net2national.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Greatest Hits Radio",Greatest Hits Radio 60s
+https://stream-al.hellorayo.co.uk/ghr60s.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Greatest Hits Radio",Greatest Hits Radio 70s
+https://stream-al.hellorayo.co.uk/ghr70s.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Greatest Hits Radio",Greatest Hits Radio 80s
+https://stream-al.hellorayo.co.uk/ghr80s.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Planet Rock",Planet Rock
+https://stream-mz.hellorayo.co.uk/planetrock.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Kerrang",Kerrang! Radio
+https://stream-al.hellorayo.co.uk/kerrang.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Jazz FM",Jazz FM
+https://stream-al.hellorayo.co.uk/jazzhigh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Absolute Radio",Absolute Radio
+https://stream-ar.hellorayo.co.uk/absoluteradiohigh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Absolute Radio",Absolute Radio 70s
+https://stream-ar.hellorayo.co.uk/absolute70shigh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Absolute Radio",Absolute Radio 80s
+https://stream-ar.hellorayo.co.uk/absolute80shigh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Absolute Radio",Absolute Radio 90s
+https://stream-ar.hellorayo.co.uk/absolute90shigh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Absolute Radio",Absolute Radio 10s
+https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Absolute Radio",Absolute Classic Rock
+https://stream-ar.hellorayo.co.uk/absoluteclassicrockhigh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="Absolute Radio",Absolute Radio Country
+https://stream-ar.hellorayo.co.uk/absolutecountryhigh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 group-title="TMM",TMM 1
+https://listen-msmn.sharp-stream.com/nme1.mp3
+#EXTINF:-1 group-title="TMM",TMM 2
+https://listen-msmn.sharp-stream.com/nme2.mp3
+#EXTINF:-1 group-title="Independent and other",Jazz London Radio
+http://radio.canstream.co.uk:8075/live.mp3

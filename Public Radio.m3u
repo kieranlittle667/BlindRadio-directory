@@ -137,3 +137,5 @@ https://wxpnhi.xpn.org/xpnhi
 https://playerservices.streamtheworld.com/api/livestream-redirect/WXXIAM.mp3
 #EXTINF:-1 group-title="WXXI",WXXI Classical
 http://playerservices.streamtheworld.com/api/livestream-redirect/WXXIFM.mp3
+#EXTINF:-1 group-title="Your Classical",Your Classical Relax
+http://relax.stream.publicradio.org/relax.mp3

@@ -961,3 +961,21 @@ https://streams.norbert.de/zappa.flac
 https://absolut-top.live-sm.absolutradio.de/absolut-top/stream/mp3
 #EXTINF:-1 group-title="Misc",Aida Radio
 https://cdn05.radio.cloud:8128/AIDA-OMNIA-GAI
+#EXTINF:-1 group-title="Regiocast",80s80s Radio
+https://streams.80s80s.de/web/mp3-192/streams.80s80s.de/
+#EXTINF:-1 group-title="Regiocast",90s90s Hits
+http://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/
+#EXTINF:-1 group-title="Regiocast",90s90s HipHop & Rap
+http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/
+#EXTINF:-1 group-title="Regiocast",90s90s Eurodance
+https://streams.90s90s.de/eurodance/mp3-192/streams.90s90s.de/
+#EXTINF:-1 group-title="RADIO BOB!",RADIO BOB! Classic Rock
+http://streams.radiobob.de/bob-classicrock/mp3-192/streams.radiobob.de/
+#EXTINF:-1 group-title="Antenne",OLDIE ANTENNE
+https://s1-webradio.oldie-antenne.de/oldie-antenne
+#EXTINF:-1 group-title="ffn",Radio Bollerwagen
+http://player.ffn.de/radiobollerwagen.mp3
+#EXTINF:-1 group-title="Absolut",Absolut Relax
+https://edge19.live-sm.absolutradio.de/absolut-relax/stream/aacp
+#EXTINF:-1 group-title="Misc",Radio Schlagerparadies
+https://webstream.schlagerparadies.de/schlagerparadies128.mp3
