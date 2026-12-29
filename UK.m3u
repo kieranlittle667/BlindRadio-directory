@@ -26,7 +26,7 @@ http://as-hls-ww-live.akamaized.net/pool_76847612/live/ww/bbc_pashto_radio/bbc_p
 #EXTINF:-1 group-title="BBC",BBC Radio 1
 http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d320000.norewind.m3u8
 #EXTINF:-1 group-title="BBC",BBC Radio 1 Anthems
-http://lsn.lv/bbcradio.m3u8?station=bbc_radio_one_anthems&bitrate=320000
+https://as-hls-ww-live.akamaized.net/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d320000.norewind.m3u8
 #EXTINF:-1 group-title="BBC",BBC Radio 1 Dance
 http://as-hls-ww.live.cf.md.bbci.co.uk/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/dash/bbc_radio_one_dance-audio=320000.norewind.m3u8
 #EXTINF:-1 group-title="BBC",BBC Radio 1Xtra
